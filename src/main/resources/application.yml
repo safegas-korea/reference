@@ -1,0 +1,14 @@
+server:
+  port: 8081  # tomcat server's port
+
+app:
+  tcp:
+    listen-port: 8080   # DR302가 접속할 TCP 서버 포트 (DR302의 Remote Port와 동일)
+    so-timeout-ms: 30000
+    rtu-inter-frame-delay-ms: 5   # RTU 프레임 사이 간격 권장치
+  data:
+    request:
+      interval: 5000     # 데이터 요청 간격, 단위 : ms
+      startAddr: 1       # 요청할 감지기의 시작 주소
+      endAddr: 5         # 요청할 감지기의 마지막 주소
+
